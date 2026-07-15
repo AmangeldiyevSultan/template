@@ -68,5 +68,5 @@
   "files.associations": {
     "*.drift": "sql"
   },
-  "dart.flutterSdkPath": ".fvm/versions/3.29.0"
+  "dart.flutterSdkPath": ".fvm/versions/3.44.0"
 }
